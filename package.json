@@ -1,0 +1,40 @@
+{
+  "name": "advanced_file_log",
+  "version": "1.0.0",
+  "description": "Advanced File Log for Nextcloud",
+  "scripts": {
+    "build": "cross-env NODE_ENV=production node_modules/.bin/webpack",
+    "dev": "cross-env NODE_ENV=development node_modules/.bin/webpack",
+    "watch": "cross-env NODE_ENV=development node_modules/.bin/webpack --watch"
+  },
+  "dependencies": {
+    "@nextcloud/axios": "^2.4.0",
+    "@nextcloud/dialogs": "^5.0.0",
+    "@nextcloud/files": "^4.0.0",
+    "@nextcloud/initial-state": "^2.1.0",
+    "@nextcloud/l10n": "^3.1.0",
+    "@nextcloud/router": "^3.0.0",
+    "@nextcloud/vue": "^9.8.2",
+    "vue": "^3.5.35",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.7",
+    "@babel/preset-env": "^7.29.7",
+    "@nextcloud/browserslist-config": "^3.0.0",
+    "@nextcloud/webpack-vue-config": "^6.0.0",
+    "@vue/compiler-sfc": "^3.5.35",
+    "babel-loader": "^10.1.1",
+    "cross-env": "^7.0.3",
+    "css-loader": "^7.1.1",
+    "node-polyfill-webpack-plugin": "^4.1.0",
+    "style-loader": "^4.0.0",
+    "vue-loader": "^17.4.2",
+    "vue-template-compiler": "^2.7.16",
+    "webpack": "^5.107.2",
+    "webpack-cli": "^7.0.3"
+  },
+  "browserslist": [
+    "extends @nextcloud/browserslist-config"
+  ]
+}

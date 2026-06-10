@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+	<id>advanced_file_log</id>
+	<name>Advanced File Log</name>
+	<summary>Detailed logging of file view, download and preview events per file and user</summary>
+	<description>Logs all file download and preview events with client type detection (Web, iOS, Android, Desktop). Provides an admin interface to browse access history per file and per user.</description>
+	<version>1.0.4</version>
+	<licence>agpl</licence>
+	<author mail="marcus@stockha.us">Marcus Stockhaus</author>
+	<namespace>AdvancedFileLog</namespace>
+	<types>
+		<filesystem/>
+	</types>
+	<category>monitoring</category>
+	<bugs>https://github.com/MarcusStockhaus/nextcloud-advanced-file-log/issues</bugs>
+	<dependencies>
+		<nextcloud min-version="27" max-version="33"/>
+	</dependencies>
+	<settings>
+		<admin>OCA\AdvancedFileLog\Settings\AdminSettings</admin>
+		<admin-section>OCA\AdvancedFileLog\Settings\AdminSection</admin-section>
+	</settings>
+</info>
